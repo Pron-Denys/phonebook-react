@@ -1,0 +1,131 @@
+main {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.form-conteiner {
+  display: inline-block;
+  margin-right: 50px;
+}
+
+.form-conteiner form {
+  border-radius: 20px;
+  padding: 50px;
+  box-shadow: 1px 1px 1px 1px black;
+}
+
+.form-conteiner input {
+  padding: 5px 30px;
+  border-radius: 3px;
+}
+
+.form-conteiner button {
+  padding: 5px 30px;
+  color: aliceblue;
+  background-color: rgba(0, 0, 255, 0.645);
+  border-radius: 5px;
+  width: 230px;
+  border: none;
+  margin-top: 15px;
+}
+
+.search {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.search input {
+  width: 700px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border-radius: 3px;
+}
+
+.search button {
+  padding-top: 7px;
+  padding-bottom: 7px;
+  border-radius: 3px;
+  border: none;
+}
+
+.contact {
+  margin-top: 15px;
+  margin-bottom: 15px;
+  height: 300px;
+  width: 600px;
+  content-visibility: auto;
+  overflow-block: scroll;
+}
+
+.contact-list {
+  display: inline-block;
+  width: 500px;
+}
+
+h1 {
+  color: aliceblue;
+  text-align: center;
+}
+
+label {
+  display: block;
+  text-align: start;
+  margin-top: 15px;
+}
+
+.conteiner {
+  background-color: rgba(255, 72, 0, 0.87);
+  text-align: center;
+  padding: 70px;
+  border-radius: 20px;
+}
+
+.conteiner-1 {
+  display: inline-block;
+  background-color: aliceblue;
+  border-radius: 20px;
+  margin-bottom: 40px;
+  padding: 20px 200px;
+}
+
+.person {
+  font-size: small;
+  box-shadow: 3px 3px 3px 3px black;
+  border-radius: 10px;
+  margin-right: 10px;
+  padding: 3px;
+  width: 300px;
+  padding-right: 200px;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 200px;
+  margin-top: 10px;
+}
+
+.edit {
+  margin-top: 20px;
+  width: 150px;
+  color: aliceblue;
+  background-color: rgba(0, 0, 255, 0.645);
+  border-radius: 5px;
+  border: none;
+}
+
+.delete {
+  margin-top: 15px;
+  width: 150px;
+  color: aliceblue;
+  background-color: rgba(255, 0, 0, 0.8);
+  border-radius: 5px;
+  border: none;
+}
+
+.save {
+  background-color: rgba(162, 0, 255, 0.868);
+  color: aliceblue;
+}
+
+.load {
+  background-color: rgba(0, 156, 0, 0.804);
+  color: aliceblue;
+}
